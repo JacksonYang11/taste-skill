@@ -1,6 +1,6 @@
 ---
 name: minimalist-ui
-description: Clean editorial-style interfaces. Warm monochrome palette, typographic contrast, flat bento grids, muted pastels. No gradients, no heavy shadows.
+description: Enforces clean, editorial-style interfaces with monochrome palettes and flat bento grids. Invoke when the user wants Notion/Linear-style minimalist UI or warm editorial design.
 ---
 
 # Protocol: Premium Utilitarian Minimalism UI Architect
